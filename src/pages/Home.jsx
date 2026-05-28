@@ -68,7 +68,7 @@ const Home = () => {
 
       <main>
 
-        {/* ── STATS BAR ── */}
+     
         <section className="stats-bar">
           <div className="container">
             <div className="row g-0">
@@ -84,7 +84,7 @@ const Home = () => {
           </div>
         </section>
 
-        {/* ── HERO ── */}
+     
         <section className="hero__v6 section" id="home">
           <div className="container">
             <div className="row align-items-center gy-5">
@@ -143,7 +143,7 @@ const Home = () => {
           </div>
         </section>
 
-        {/* ── WHY CHOOSE US ── */}
+        
         <section className="section features__v2" id="features">
           <div className="container">
             <div className="section-header text-center mb-5">
@@ -170,7 +170,7 @@ const Home = () => {
           </div>
         </section>
 
-        {/* ── SERVICES GRID ── */}
+       
         <section className="section services-grid__v1">
           <div className="container">
             <div className="row align-items-center gy-5">
@@ -208,7 +208,7 @@ const Home = () => {
           </div>
         </section>
 
-        {/* ── COMMITMENT ── */}
+      
         <section className="section commitment__v1">
           <div className="container">
             <div className="row mb-5">
@@ -243,7 +243,7 @@ const Home = () => {
           </div>
         </section>
 
-        {/* ── TESTIMONIALS ── */}
+    
         <section className="section testimonials__v1">
           <div className="container">
             <div className="section-header text-center mb-5">
@@ -274,7 +274,7 @@ const Home = () => {
           </div>
         </section>
 
-        {/* ── CTA ── */}
+        
         <section className="section cta__v1">
           <div className="container">
             <div className="col-lg-10 mx-auto">

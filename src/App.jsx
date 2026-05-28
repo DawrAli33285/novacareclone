@@ -35,7 +35,11 @@ function App() {
       <Header />
       <Routes>
         <Route path="/" element={<Home />} />
-        
+        <Route path='/about' element={<About/>}/>
+        <Route path='/services' element={<Services/>}/>
+        <Route path='/specialties' element={<Specialties/>}/>
+        <Route path='/why-choose-us' element={<WhyChooseUs/>}/>
+        <Route path='/contact' element={<Contact/>}/>
       </Routes>
       <Footer />
     </>
